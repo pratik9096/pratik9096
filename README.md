@@ -27,7 +27,7 @@ Java Developer | Backend Developer | Full Stack Enthusiast
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,mysql" />
+  <img src="https://skillicons.dev/icons?i=java,js" />
 </p>
 
 ### Backend Development
